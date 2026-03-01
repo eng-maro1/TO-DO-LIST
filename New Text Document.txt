@@ -1,0 +1,31 @@
+益 Project name: TODO List System using C++ and SFML !!!!
+
+益 Team number: Gen_121
+
+益 Team Members:
+
+☞ Mohamed Ashraf Abdelsalam Mohamed Kefafy    2023170481
+☞ Mohamed Ahmed Mohamed Hamad Abdelsalam      2023170476
+☞ Mohamed Ehab Mohamed Turkey                 2023170483
+☞ Ahmed Nagah Saeed Basiouny                  2023170066
+☞ Kenzy Abelmonaem Hosny Abelmonaem Mohsen    2023170447
+☞ Farah Mostafa Ebrahim Mohamed               2023170427
+☞ Aya Mohamed Maher Ebed                      2023170757
+
+益 TA: Ahmed Hatem
+
+益 Project Description :
+
+☞ Our TODO List System which allows the user to enter his tasks and specify their priorities.
+☞ Each user has a private username and password to login and logout from our “To Do List” system”.
+☞ Project Functionalities:
+  ♡ Allow the user to add new task.
+  ♡ Allow the user to mark the task as done.
+  ♡ Allow the user to edit specific task.
+  ♡ Allow the user to delete specific task.
+  ♡ Display all the tasks.
+  ♡ Display all the Done tasks.
+  ♡ Display all the overdue tasks.
+  ♡ Display the tasks that need to be done today.
+  ♡ Search for specific task by its title or number or timing.
+  ♡ All of these data are saved in files. 

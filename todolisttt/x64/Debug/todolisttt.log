@@ -1,0 +1,132 @@
+﻿  todolisttt.cpp
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(275,28): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(279,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(283,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(289,30): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(289,25): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(317,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(317,26): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(347,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(347,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(453,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(453,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(588,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(588,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(592,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(592,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(596,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(596,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(600,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(600,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(604,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(604,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(635,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(639,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(639,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(696,26): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(696,20): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(755,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(755,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(778,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(778,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(825,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(825,26): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1198,48): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1203,46): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1203,40): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1206,46): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1212,51): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1212,46): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1214,51): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1214,46): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1220,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1220,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1224,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1224,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1663,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1663,30): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1668,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1678,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1678,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1681,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1681,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1684,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1684,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1697,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1703,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1703,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1978,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1978,28): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1983,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1994,41): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1994,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1998,41): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(1998,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2002,41): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2002,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2012,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2012,32): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2022,41): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2022,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2066,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2066,30): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2071,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2081,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2081,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2084,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2084,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2087,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2087,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2100,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2113,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2113,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2117,38): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2117,32): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2121,42): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2121,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2132,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2132,30): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2161,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2161,30): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2166,35): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2176,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2176,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2179,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2179,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2182,39): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2182,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2195,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2208,37): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2208,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2212,38): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2212,32): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2216,42): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2216,36): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2237,40): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2237,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2385,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2389,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2393,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2397,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2401,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2472,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2476,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2480,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2484,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2488,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2590,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2594,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2598,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2602,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2606,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2705,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2709,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2713,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2717,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(2721,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(3019,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(3025,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(558,1): warning C4715: 'signuppage': not all control paths return a value
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(3037,1): warning C4715: 'search': not all control paths return a value
+C:\Users\lenovo\Desktop\todolisttt\todolisttt.cpp(3063,1): warning C4715: 'searchdate': not all control paths return a value
+  todolisttt.vcxproj -> C:\Users\lenovo\Desktop\todolisttt\x64\Debug\todolisttt.exe
